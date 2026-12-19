@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delay Beacon · Studio overview</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="lucide.js"></script>
+  <script defer src="queue.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><div class="wrap bar">
+    <a class="logo" href="#overview"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 17v6m7-13v20m7-26v32m7-24v16m7-20v24m7-15v6"/></svg>Delay Beacon</a>
+    <nav>
+      <a href="#overview"><i data-lucide="layout-dashboard"></i>Overview</a>
+      <a href="#alerts"><i data-lucide="bell"></i>Alert log</a>
+      <a href="#teams"><i data-lucide="users"></i>Pilot teams</a>
+    </nav>
+    <button id="workspace" class="plain"><img src="profile.jpg" alt=""><span id="studio"></span><i data-lucide="chevron-down"></i></button>
+  </div></header>
+  <main class="wrap" id="main"></main>
+  <footer class="wrap"><span>Delay Beacon &nbsp; / &nbsp; VA-02371</span><button class="plain" id="mode"></button></footer>
+  <dialog aria-labelledby="dialogTitle"><form id="form"></form></dialog>
+  <div id="notice" role="status"></div>
+</body>
+</html>
